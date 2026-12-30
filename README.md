@@ -2,6 +2,8 @@
 
 Just a dark low contrast color scheme with green and  sandy colors.
 
+![Screenshot](screenshots/example_1.png)
+
 ### Installation
 
 Just add this to your lazy setup.
