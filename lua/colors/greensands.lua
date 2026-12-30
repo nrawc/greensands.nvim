@@ -8,7 +8,7 @@ local colors = {
     cyan       = "#5cd6ce",
     violet     = "#AE81FF",
 
-    background   = "#1f1f1f",
+    background   = "#042328",
     gutter       = "#4B5345",
     selection    = "#334230",
     text         = "#AF9374",
