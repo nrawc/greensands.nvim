@@ -1,0 +1,17 @@
+## greensands.nvim
+
+Just a dark low contrast color scheme with green and  sandy colors.
+
+### Installation
+
+Just add this to your lazy setup.
+
+```lua
+"nrawc/greensands.nvim"
+```
+
+Then add this to your init.lua to enable the colorscheme.
+
+```lua
+vim.cmd.colorscheme('greensands')
+```
